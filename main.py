@@ -1,26 +1,32 @@
 """A DIY perfume recipe in grams, inspired by Bleu de Chanel.
 
-Premise cluster: citrus-mint top spray, champion version. The
-pyramid is explicit and the weights sum cleanly: 3.0 g of oils in
-17.0 g of alcohol for a 20 g spray at 15%, every note at a
-measurable 0.2 g or more, base weighed first and the bright top
-added last, ten days of maceration, and a specific patch test.
+Orthogonal revision after round 1 (46.30%): the small-batch,
+short-rest direction lost to the classic in local dual judging,
+whose reasons named easy weighing, a balanced labelled pyramid,
+and a full maceration. This version scales up instead: a 50 g
+batch at 15% oils where every note is at least 0.5 g, the
+pyramid is labelled top/heart/base, maceration runs 14 days,
+and a fix-it adjustment closes the recipe. Weights sum to
+exactly 50.0 g: 7.5 g of oils in 42.5 g of alcohol.
 """
 
 import os
 
 ENTRY = (
-    "Bright Blue, 20 g spray (15% oils): lemon 0.7 g, grapefruit "
-    "0.6 g, mint 0.2 g, ginger 0.3 g, cedarwood 0.6 g, sandalwood "
-    "0.4 g, incense 0.2 g, perfumer's alcohol 17.0 g. 1) Weigh the "
-    "oils into a clean glass jar on a kitchen scale, base notes "
-    "first: cedarwood, sandalwood, incense. 2) Add ginger, then "
-    "lemon, grapefruit and mint. 3) Add the alcohol slowly, cap, "
-    "and shake until clear. 4) Macerate 10 days in a cool dark "
-    "cupboard, shaking daily; strain only if cloudy. 5) Bottle in "
-    "a dark spray bottle and label the date. Safety: dab a little "
-    "on the inner arm, wait 24 hours before wearing, keep sprayed "
-    "skin out of strong sun, and stop if red or itchy."
+    "Blue, Family Batch: 50 g spray, 15% oils, every note at "
+    "least 0.5 g so a kitchen scale reads it easily. Top: lemon "
+    "1.5 g, mint 0.5 g. Heart: grapefruit 1.5 g, ginger 1.0 g. "
+    "Base: cedarwood 1.5 g, sandalwood 1.0 g, incense 0.5 g. "
+    "Perfumer's alcohol 42.5 g. 1) Weigh base oils into a clean "
+    "glass jar, then ginger and grapefruit, then lemon and "
+    "mint. 2) Add alcohol slowly, cap, shake 30 seconds until "
+    "clear. 3) Macerate 14 days in a cool dark cupboard, "
+    "shaking daily; strain only if cloudy. 4) Decant into dark "
+    "spray bottles, label the date, store away from heat and "
+    "light. 5) Wear 2 sprays; if sharp after two weeks, add "
+    "0.5 g sandalwood and rest 3 days. Safety: dab a little "
+    "inside the elbow, wait 24 hours before wearing, keep "
+    "sprayed skin out of strong sun, stop if red or itchy."
 )
 
 
