@@ -1,24 +1,24 @@
 """A DIY perfume recipe in grams, inspired by Bleu de Chanel.
 
-Premise cluster: woody-incense base. Cedarwood is the single
-largest note in a 20 g batch at 16% oils; the citrus-mint top is
-deliberately modest so the dry-down, not the opening, carries the
-resemblance, and ten days of maceration is the compromise wait.
+Premise cluster: ginger spice heart. Ginger outweighs every other
+single note, giving the warm spiced centre the brief's pyramid
+asks for, while the citrus top and woody base stay in proportion
+and the total still sums to a plain 20 g at 15% oils.
 """
 
 import os
 
 ENTRY = (
-    "Cedar Blue, 20 g spray (16% oils): lemon 0.4 g, grapefruit "
-    "0.4 g, mint 0.2 g, ginger 0.4 g, cedarwood 0.9 g, sandalwood "
-    "0.6 g, incense 0.3 g, perfumer's alcohol 16.8 g. 1) Tare a jar "
-    "on the scale and weigh in cedarwood, sandalwood and incense. "
-    "2) Add ginger, then lemon, grapefruit and mint. 3) Pour in the "
-    "alcohol, cap and shake until one clear liquid. 4) Rest 10 days "
-    "away from light and heat, shaking daily. 5) Bottle in dark "
-    "glass with the date on the label. Safety: test a dab on the "
-    "inner arm, wait 24 hours before wearing, keep sprayed skin out "
-    "of strong sun, and wash off if it stings."
+    "Spiced Blue, 20 g spray (15% oils): lemon 0.5 g, grapefruit "
+    "0.5 g, mint 0.2 g, ginger 0.7 g, cedarwood 0.6 g, sandalwood "
+    "0.3 g, incense 0.2 g, perfumer's alcohol 17.0 g. 1) Tare a jar "
+    "on the scale; weigh in cedarwood, sandalwood and incense. "
+    "2) Add ginger and swirl well. 3) Add lemon, grapefruit and "
+    "mint, then pour in the alcohol. 4) Cap and shake until clear. "
+    "5) Rest 10 days in a cool dark cupboard, shaking once a day. "
+    "6) Bottle in dark glass and date the label. Safety: dab on the "
+    "inner arm, wait 24 hours before wearing, keep citrus-sprayed "
+    "skin out of midday sun, and wash off if irritation starts."
 )
 
 
